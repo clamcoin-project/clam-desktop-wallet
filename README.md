@@ -28,7 +28,7 @@ Hold, stake and claim CLAM with keys that stay on your computer.
 
 > The wallet is the file on your disk: wallet.dat in the data directory holds every key and every imported address.
 
-## What Clam Coin Wallet does
+## What Clam Coin Wallet does?
 
 Clam Coin Wallet is a desktop program for the CLAM proof-of-stake network on Windows, macOS and Linux. It stores your keys in wallet.dat inside its data directory, builds and signs transactions on your computer and shows the balance that the chain on your disk supports. There is no account to create and no web wallet to open, and no page here asks for a sign-in, a private key or a seed phrase.
 
